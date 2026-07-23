@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YouTube Clone</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="header">
+  <div class="header-left">
+    <button class="icon-btn" id="menuBtn" title="Menu">
+      <svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+    <a href="#" class="logo" id="logoBtn">
+      <svg viewBox="0 0 90 20" class="logo-icon">
+        <path d="M27.9727 3.12324C27.6435 1.89323 26.6768 0.926623 25.4468 0.597366C23.2197 2.24288e-07 14.285 0 14.285 0C14.285 0 5.35042 2.24288e-07 3.12323 0.597366C1.89323 0.926623 0.926623 1.89323 0.597366 3.12324C2.24288e-07 5.35042 0 10 0 10C0 10 2.24288e-07 14.6496 0.597366 16.8768C0.926623 18.1068 1.89323 19.0734 3.12323 19.4026C5.35042 20 14.285 20 14.285 20C14.285 20 23.2197 20 25.4468 19.4026C26.6768 19.0734 27.6435 18.1068 27.9727 16.8768C28.5701 14.6496 28.5701 10 28.5701 10C28.5701 10 28.5677 5.35042 27.9727 3.12324Z" fill="#FF0000"/>
+        <path d="M11.4253 14.2854L18.8477 10.0004L11.4253 5.71533V14.2854Z" fill="white"/>
+      </svg>
+      <span>YouTube<sup>clone</sup></span>
+    </a>
+  </div>
+
+  <div class="header-center">
+    <form class="search-form" id="searchForm">
+      <input type="text" id="searchInput" placeholder="Search" autocomplete="off">
+      <button type="submit" class="search-btn" title="Search">
+        <svg viewBox="0 0 24 24"><path d="M21 21l-4.35-4.35M11 19a8 8 0 1 1 0-16 8 8 0 0 1 0 16z" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+      </button>
+    </form>
+    <button class="icon-btn mic-btn" title="Search with your voice">
+      <svg viewBox="0 0 24 24"><path d="M12 15a3 3 0 003-3V6a3 3 0 10-6 0v6a3 3 0 003 3z" stroke="currentColor" stroke-width="2" fill="none"/><path d="M19 11a7 7 0 01-14 0M12 18v3" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+
+  <div class="header-right">
+    <button class="icon-btn" id="themeBtn" title="Toggle theme">
+      <svg viewBox="0 0 24 24" id="themeIcon"><path d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.36 6.36l-.7-.7M6.34 6.34l-.7-.7m12.72 0l-.7.7M6.34 17.66l-.7.7M12 8a4 4 0 100 8 4 4 0 000-8z" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+    </button>
+    <button class="icon-btn" title="Create">
+      <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+    <button class="icon-btn" title="Notifications">
+      <svg viewBox="0 0 24 24"><path d="M12 22a2.5 2.5 0 002.5-2.5h-5A2.5 2.5 0 0012 22zM18.5 15.5V10a6.5 6.5 0 10-13 0v5.5L4 17.5v1h16v-1l-1.5-2z" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linejoin="round"/></svg>
+      <span class="badge">3</span>
+    </button>
+    <div class="avatar" id="avatarBtn" title="Your account">Y</div>
+  </div>
+</header>
+
+<!-- ===== SIDEBAR ===== -->
+<aside class="sidebar" id="sidebar">
+  <nav class="sidebar-section">
+    <a class="sidebar-item active" data-view="home">
+      <svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8M5 10v10h14V10" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linejoin="round"/></svg>
+      <span>Home</span>
+    </a>
+    <a class="sidebar-item" data-view="shorts">
+      <svg viewBox="0 0 24 24"><path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linejoin="round"/></svg>
+      <span>Shorts</span>
+    </a>
+    <a class="sidebar-item" data-view="subscriptions">
+      <svg viewBox="0 0 24 24"><path d="M4 6l8-3 8 3v6c0 5-3.4 8.4-8 9-4.6-.6-8-4-8-9V6z" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linejoin="round"/></svg>
+      <span>Subscriptions</span>
+    </a>
+  </nav>
+  <hr>
+  <nav class="sidebar-section">
+    <a class="sidebar-item" data-view="library">
+      <svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <span>Library</span>
+    </a>
+    <a class="sidebar-item" data-view="history">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8" fill="none"/><path d="M12 7v5l3 3" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg>
+      <span>History</span>
+    </a>
+    <a class="sidebar-item" data-view="liked">
+      <svg viewBox="0 0 24 24"><path d="M7 22h11a2 2 0 002-2l1-8a2 2 0 00-2-2h-6l1-5a2 2 0 00-2-2L7 9v13z" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linejoin="round"/><path d="M7 9H3v13h4" stroke="currentColor" stroke-width="1.8" fill="none"/></svg>
+      <span>Liked videos</span>
+    </a>
+  </nav>
+  <hr>
+  <div class="sidebar-section subs-list">
+    <p class="sidebar-heading">Subscriptions</p>
+    <!-- populated by JS -->
+  </div>
+</aside>
+
+<!-- ===== MAIN CONTENT ===== -->
+<main class="main" id="main">
+
+  <!-- Category chips -->
+  <div class="chips" id="chips"></div>
+
+  <!-- Home: video grid -->
+  <section class="video-grid" id="videoGrid"></section>
+
+  <!-- Watch page -->
+  <section class="watch-page hidden" id="watchPage">
+    <div class="watch-layout">
+      <div class="watch-main">
+        <div class="player" id="player">
+          <svg class="play-icon" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
+          <div class="player-scrub"><div class="player-scrub-fill" id="scrubFill"></div></div>
+        </div>
+        <h1 class="watch-title" id="watchTitle"></h1>
+
+        <div class="watch-meta">
+          <div class="channel-line">
+            <div class="channel-avatar" id="watchAvatar"></div>
+            <div>
+              <p class="channel-name" id="watchChannel"></p>
+              <p class="channel-subs" id="watchSubs"></p>
+            </div>
+            <button class="subscribe-btn" id="subscribeBtn">Subscribe</button>
+          </div>
+          <div class="watch-actions">
+            <div class="like-dislike">
+              <button class="action-btn" id="likeBtn">
+                <svg viewBox="0 0 24 24"><path d="M7 22h11a2 2 0 002-2l1-8a2 2 0 00-2-2h-6l1-5a2 2 0 00-2-2L7 9v13z" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linejoin="round"/><path d="M7 9H3v13h4" stroke="currentColor" stroke-width="1.8" fill="none"/></svg>
+                <span id="likeCount"></span>
+              </button>
+              <div class="divider-v"></div>
+              <button class="action-btn" id="dislikeBtn">
+                <svg viewBox="0 0 24 24" style="transform:rotate(180deg)"><path d="M7 22h11a2 2 0 002-2l1-8a2 2 0 00-2-2h-6l1-5a2 2 0 00-2-2L7 9v13z" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linejoin="round"/><path d="M7 9H3v13h4" stroke="currentColor" stroke-width="1.8" fill="none"/></svg>
+              </button>
+            </div>
+            <button class="action-btn pill">
+              <svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 001 1h14a1 1 0 001-1v-7M16 6l-4-4-4 4M12 2v14" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span>Share</span>
+            </button>
+            <button class="action-btn pill">
+              <svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.8" fill="currentColor"/><circle cx="12" cy="12" r="1.8" fill="currentColor"/><circle cx="19" cy="12" r="1.8" fill="currentColor"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="description-box" id="descriptionBox">
+          <p class="desc-meta" id="descMeta"></p>
+          <p class="desc-text" id="descText"></p>
+        </div>
+
+        <div class="comments-section">
+          <p class="comments-count" id="commentsCount"></p>
+          <div class="add-comment">
+            <div class="channel-avatar small">Y</div>
+            <input type="text" placeholder="Add a comment..." id="commentInput">
+          </div>
+          <div class="comments-list" id="commentsList"></div>
+        </div>
+      </div>
+
+      <div class="watch-sidebar" id="watchSidebar"></div>
+    </div>
+  </section>
+
+</main>
+
+<div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
